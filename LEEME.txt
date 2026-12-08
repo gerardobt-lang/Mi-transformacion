@@ -1,0 +1,15 @@
+MI TRANSFORMACIÓN — APP DE 30 DÍAS
+
+Archivos:
+- index.html: aplicación interactiva.
+- manifest.webmanifest: configuración para instalarla.
+- sw.js: caché para uso sin conexión después de la primera carga.
+- icon.svg: icono de la aplicación.
+
+IMPORTANTE:
+Para instalarla como aplicación desde Chrome/Android, los archivos deben estar publicados en un sitio HTTPS.
+Después abre la dirección en Chrome, toca el menú ⋮ y elige “Instalar aplicación” o “Agregar a pantalla de inicio”.
+
+Los registros se guardan en el almacenamiento local del navegador (localStorage) de ese dispositivo y navegador. No se sincronizan entre dispositivos. Usa “Exportar respaldo” en la pestaña “Editar hábitos” para guardar una copia JSON y “Importar respaldo” para recuperarla.
+
+Para probarla en computadora, abre index.html. Algunas funciones de instalación y uso sin conexión requieren HTTPS.
