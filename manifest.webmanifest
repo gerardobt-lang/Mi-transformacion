@@ -1,0 +1,18 @@
+{
+  "name": "Disciplina Total",
+  "short_name": "Disciplina Total",
+  "description": "Pequeños hábitos, grandes cambios. Bienestar, fuerza y evolución personal.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F5E8D3",
+  "theme_color": "#F5E8D3",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
