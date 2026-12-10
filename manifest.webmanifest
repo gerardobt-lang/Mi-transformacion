@@ -1,0 +1,10 @@
+{
+  "name": "Mi Transformación",
+  "short_name": "Mi Transformación",
+  "description": "Bienestar integral, hábitos, objetivos y evolución personal.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#101c22",
+  "theme_color": "#142b32",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
