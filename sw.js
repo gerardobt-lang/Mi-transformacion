@@ -1,4 +1,4 @@
-const CACHE = "disciplina-total-v31";
+const CACHE = "disciplina-total-v32";
 const FILES = ["./", "./index.html", "./manifest.webmanifest", "./icon.svg"];
 self.addEventListener("install", event => event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(FILES)).then(() => self.skipWaiting())));
 self.addEventListener("activate", event => event.waitUntil((async () => {
